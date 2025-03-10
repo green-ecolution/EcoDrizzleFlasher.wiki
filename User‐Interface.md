@@ -1,1 +1,1 @@
-# Main Components of the UI
+## Main Components of the UI
