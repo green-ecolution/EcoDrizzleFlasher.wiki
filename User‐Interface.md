@@ -23,7 +23,7 @@ The AppKey is a 128-bit key (16 bytes) that is only known to the device and the 
 The sensor description is optional. Additional information can be saved here if necessary.
 
 ### Register-/Flash-Button
-The button triggers two different actions, which are executed one after the other. This sequence must be maintained, otherwise the sensor cannot be properly registered in the TTN and will not work.
+The button is disabled until all data has been entered in the fields. The button triggers two different actions, which are executed one after the other. This sequence must be maintained, otherwise the sensor cannot be properly registered in the TTN and will not work.
 
 1. Register sensor in TTN
 
