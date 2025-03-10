@@ -1,19 +1,23 @@
 # Main Components of the UI
-The user interface contains five input fields and one button. 
+The user interface contains five input fields and one button. The important data required by the TTN to create the microcontroller can be entered in the input fields.
 1. DeviceID
 2. JoinEUI
 3. DevEUI
 4. AppKey
 5. Sensor-Description
-
-The important data required by the TTN to create the microcontroller can be entered in the input fields.
+6. Button for registering the microcontroller in the TTN and for flashing the code to the ESP32
 
 ### DeviceID
+The DeviceID is a unique name for the device in the TTN.
 
 ### JoinEUI
+The JoinEUI is a unique identifier for a LoRaWAN application (64-bit / 8-byte). It helps to assign a device to a specific application during the OTAA (Over the air activation) join process.
 
 ### DevEUI
+The DevEUI is a globally unique device identifier (64-bit / 8-byte). It identifies an individual LoRaWAN device and is normally specified by the manufacturer.
 
 ### AppKey
+The AppKey is a 128-bit key (16 bytes) that is only known to the device and the network server. It is required for OTAA to ensure secure encryption of communication. The AppKey is used together with the DevEUI and JoinEUI to derive the session keys (NwkSKey and AppSKey) for the actual LoRaWAN communication.
 
 ### Sensor-Description
+The sensor description is optional. Additional information can be saved here if necessary.
