@@ -21,3 +21,12 @@ The AppKey is a 128-bit key (16 bytes) that is only known to the device and the 
 
 ### Sensor-Description
 The sensor description is optional. Additional information can be saved here if necessary.
+
+### Register-/Flash-Button
+The button triggers two different actions, which are executed one after the other. This sequence must be maintained, otherwise the sensor cannot be properly registered in the TTN and will not work.
+
+1. Register sensor in TTN
+The first step is to register the sensor in the TTN. The data previously entered by the user is used for this. This process takes little time and if an error occurs, the sensor is not registered.
+
+2. Flashing the microcontroller
+In this step, the microcontroller is flashed with the necessary software. First, the latest version is automatically downloaded from GitHub. The code is then flashed to the ESP32. This takes some time. If an error occurs, the ESP32 is not flashed.
