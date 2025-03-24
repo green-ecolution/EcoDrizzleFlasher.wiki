@@ -31,6 +31,10 @@ In addition to the specific servers, the device must be created with the followi
 
 ***
 
+# Formatting the inputs
+
+***
+
 # JSON-Request-Bodys
 The following is an example JSON request body for the application server. These are required to provide the respective server with the necessary information about the device. File: [JsonRequestBodies.kt](../blob/develop/EcoDrizzleFlasher/composeApp/src/desktopMain/kotlin/org/ecodrizzle/de/JsonRequestBodies.kt)
 
