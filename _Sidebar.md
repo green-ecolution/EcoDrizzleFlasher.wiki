@@ -12,7 +12,6 @@
 
 # Registration in TTN
 1. [API-Calls](Registration-in-TTN#api-calls)
-* [KTOR](Registration-in-TTN#ktor)
 2. [JSON-Request-Bodys](Registration-in-TTN#json-request-bodys)
 
 # Flashing of Microcontroller
