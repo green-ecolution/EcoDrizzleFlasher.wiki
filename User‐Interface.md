@@ -19,6 +19,7 @@ Depending on the function of the input field, the input is formatted specificall
 
 ## Buttons
 
+The login button initiates the login and opens a window in the browser:
 <p align="center">
   <img src="https://github.com/user-attachments/assets/325eb4ef-67cb-4088-a530-7b7b86c1bddc" alt="Bildbeschreibung">
 </p> 
