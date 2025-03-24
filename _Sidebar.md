@@ -8,8 +8,6 @@
 2. [Input-Fields](User‐Interface#input-fields)
 3. [Buttons](User‐Interface#buttons)
 
-# Manual
-
 # Login
 
 # Registration in TTN
