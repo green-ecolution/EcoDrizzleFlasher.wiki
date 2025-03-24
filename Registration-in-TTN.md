@@ -31,7 +31,12 @@ In addition to the specific servers, the device must be created with the followi
 
 ***
 
-# Formatting the inputs
+# Formatting of inputs
+The data must be specially formatted so that it arrives correctly in the TTN:
+`endDeviceIdField.inputField("DeviceID",14, add0x = false,
+                onlyDigits = false, randomGeneration = false, excluteSpecialChar = true, defaultCycle = null) { newValue ->
+                endDeviceId = newValue
+            }`
 
 ***
 
