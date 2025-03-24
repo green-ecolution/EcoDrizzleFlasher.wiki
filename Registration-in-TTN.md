@@ -3,6 +3,11 @@ The Flashertool has the function to create the microcontroller in the TTN. No ot
 
 File: [ApiManager.kt](../blob/develop/EcoDrizzleFlasher/composeApp/src/desktopMain/kotlin/org/ecodrizzle/de/ApiManager.kt)
 
+To send the Requests to the TTN we use KTOR. KTOR is a Kotlin framework for building web servers and making HTTP requests. It is lightweight, asynchronous, and flexible, using Kotlin coroutines for efficiency. You can use it to create APIs or communicate with web services.
+
+💡 Ktor Server → Builds web applications & APIs
+💡 Ktor Client → Sends HTTP requests (e.g., fetch data from an API)
+
 The following servers must be addressed to create a device correctly in the TTN:
 1. Application-Server
 2. Join-Server
