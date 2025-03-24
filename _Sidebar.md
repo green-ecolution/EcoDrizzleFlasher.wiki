@@ -5,11 +5,11 @@
 
 # Manual
 
-# User-Interface
-1. [Basic Information](User‐Interface#basic-information)
-
 # Login
 
 # Registration in TTN
 
 # Flashing of Microcontroller
+
+# User-Interface
+1. [Basic Information](User‐Interface#basic-information)
