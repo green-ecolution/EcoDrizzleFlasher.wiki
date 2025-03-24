@@ -1,4 +1,4 @@
-# Basic Information
+## Basic Information
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b9c25558-b4e5-4706-a665-172602590509" alt="Bildbeschreibung" width="45%">
