@@ -1,7 +1,7 @@
 # API-Calls
 The Flashertool has the function to create the microcontroller in the TTN. No other Functionalities, such as deleting or changing the sensors, are supported.
 
-The following servers must be addressed for a device to be created correctly in the TTN:
+The following servers must be addressed to create a device correctly in the TTN:
 1. Application-Server
 2. Join-Server
 3. Network-Server
