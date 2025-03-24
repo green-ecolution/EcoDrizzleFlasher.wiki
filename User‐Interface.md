@@ -30,7 +30,7 @@ In addition to the input fields, there are buttons for the automatic generation 
   <img src="https://github.com/user-attachments/assets/d35e3527-dd37-4aa1-9baa-db630caaed51" alt="Bildbeschreibung">
 </p> 
 
-Another button can be used to create the TTN and starts the flashing process:
+Another button can be used to create the TTN and starts the flashing process. It is locked until the User has entered all informations into the Inputfields:
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1f94d6fe-ba14-47c8-b22d-1e576d6e68a8" alt="Bildbeschreibung">
 </p> 
