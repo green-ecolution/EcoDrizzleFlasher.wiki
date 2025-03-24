@@ -8,4 +8,6 @@ The following input fields are provided for registration:
 6. Description
 
 ![Screenshot 2025-03-24 102154](https://github.com/user-attachments/assets/00309ad8-30b6-431d-8dd4-2fe04b909e1c)
+<img src="https://github.com/user-attachments/assets/00309ad8-30b6-431d-8dd4-2fe04b909e1c" alt="Bildbeschreibung" width="20px">
+
 
