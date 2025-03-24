@@ -1,12 +1,12 @@
 # Home
-1. [Purpose of the project](#Introduction)
-2. [Content of this Repository](#content-of-this-repository)
-3. [Further Information](#further-information)
+1. [Purpose of the project](Home#purpose-of-the-project)
+2. [Content of this Repository](Home#content-of-this-repository)
+3. [Further Information](Home#further-information)
 
 # Manual
 
 # User-Interface
-1. [Basic Information](#Basic-Information)
+1. [Basic Information](User-Interface#Basic-Information)
 
 # Login
 
