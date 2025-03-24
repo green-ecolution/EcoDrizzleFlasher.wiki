@@ -12,6 +12,6 @@
 
 # Registration in TTN
 1.[API-Calls]
-2.[TEst]
+2.[JSON-Request-Bodys]
 
 # Flashing of Microcontroller
