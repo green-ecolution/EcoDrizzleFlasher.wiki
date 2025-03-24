@@ -6,6 +6,7 @@
 # User-Interface
 1. [Basic Information](User‐Interface#basic-information)
 2. [Input-Fields](User‐Interface#input-fields)
+3. [Buttons](User‐Interface#buttons)
 
 # Manual
 
