@@ -22,7 +22,7 @@ To create the Device on the Network-Server you need the following Requestlink an
 In addition to the specific servers, the device must be created with the following link so that it is created and displayed in the TTN within the application: `https://zde.eu1.cloud.thethings.industries/api/v3/applications/your-applicationID/devices`
 
 # JSON-Request-Bodys
-The following is an example JSON request body for the application server. These are required to provide the respective server with the necessary information about the device
+The following is an example JSON request body for the application server. These are required to provide the respective server with the necessary information about the device. [JsonRequestBodies.kt](pfad/zur/datei.txt)
 
 ```json
 {
