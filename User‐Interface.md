@@ -14,7 +14,11 @@ The following input fields are provided for registration and flashing of the Mic
 6. Description
 Depending on the function of the input field, the input is formatted specifically.
 
-In addition to the input fields, there are buttons for the automatic generation of credentials for certain input fields. Another button can be used to create the TTN and starts the flashing process.
+In addition to the input fields, there are buttons for the automatic generation of credentials for certain input fields. 
+
+![Screenshot 2025-03-24 104941](https://github.com/user-attachments/assets/d35e3527-dd37-4aa1-9baa-db630caaed51)
+
+Another button can be used to create the TTN and starts the flashing process.
 
 
 
