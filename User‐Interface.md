@@ -16,7 +16,7 @@ The following input fields are provided for registration and flashing of the Mic
 5. Transmission interval in hours
 6. Description
 
-Depending on the function of the input field, the input is formatted specifically.
+Depending on the function of the input field, the input is formatted specifically. [Visit Example](https://www.example.com)
 
 ## Buttons
 
