@@ -6,6 +6,7 @@
 # Manual
 
 # User-Interface
+1. [Basic Information]
 
 # Login
 
