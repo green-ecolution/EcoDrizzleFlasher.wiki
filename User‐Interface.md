@@ -1,4 +1,7 @@
 # Basic Information
+
+<img src="https://github.com/user-attachments/assets/00309ad8-30b6-431d-8dd4-2fe04b909e1c" alt="Bildbeschreibung" width="70%">
+
 The following input fields are provided for registration and flashing of the Microcontroller:
 1. DeviceID
 2. JoinEUI
@@ -6,7 +9,5 @@ The following input fields are provided for registration and flashing of the Mic
 4. AppKey
 5. Transmission interval in hours
 6. Description
-
-<img src="https://github.com/user-attachments/assets/00309ad8-30b6-431d-8dd4-2fe04b909e1c" alt="Bildbeschreibung" width="70%">
 
 
