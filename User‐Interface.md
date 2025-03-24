@@ -15,6 +15,7 @@ The following input fields are provided for registration and flashing of the Mic
 4. AppKey
 5. Transmission interval in hours
 6. Description
+
 Depending on the function of the input field, the input is formatted specifically.
 
 ## Buttons
