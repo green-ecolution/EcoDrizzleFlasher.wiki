@@ -18,6 +18,11 @@ The following input fields are provided for registration and flashing of the Mic
 Depending on the function of the input field, the input is formatted specifically.
 
 ## Buttons
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/325eb4ef-67cb-4088-a530-7b7b86c1bddc" alt="Bildbeschreibung">
+</p> 
+
 In addition to the input fields, there are buttons for the automatic generation of credentials for certain input fields:
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d35e3527-dd37-4aa1-9baa-db630caaed51" alt="Bildbeschreibung">
