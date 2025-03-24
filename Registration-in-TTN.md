@@ -32,8 +32,14 @@ In addition to the specific servers, the device must be created with the followi
 ***
 
 # Formatting of inputs
-The data must be specially formatted so that it arrives correctly in the TTN:
+The data must be specially formatted so that it arrives correctly in the TTN. The following formatting options are currently required and differ from input to input:
+1. Length of the Input
+2. Adding 0x
+3. Only Digits
+4. Random Generation
+5. Special letters
 
+The following input field may contain a maximum of 14 chars. It does not require the addition of “0x”, both numbers and letters may be entered, the name can't be randomly generated, special chars are not permitted (ä, ü, /, etc.).
 ```kotlin
 # This is an example how the End-Device-ID-Field is formated
 endDeviceIdField.inputField(
