@@ -33,6 +33,7 @@ In addition to the specific servers, the device must be created with the followi
 
 # Formatting of inputs
 The data must be specially formatted so that it arrives correctly in the TTN:
+
 ```kotlin
 endDeviceIdField.inputField(
     label = "DeviceID",
