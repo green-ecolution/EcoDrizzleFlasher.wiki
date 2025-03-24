@@ -15,10 +15,10 @@ The following input fields are provided for registration and flashing of the Mic
 Depending on the function of the input field, the input is formatted specifically.
 
 In addition to the input fields, there are buttons for the automatic generation of credentials for certain input fields. 
-
 ![Screenshot 2025-03-24 104941](https://github.com/user-attachments/assets/d35e3527-dd37-4aa1-9baa-db630caaed51)
 
 Another button can be used to create the TTN and starts the flashing process.
+![Screenshot 2025-03-24 104947](https://github.com/user-attachments/assets/1f94d6fe-ba14-47c8-b22d-1e576d6e68a8)
 
 
 
