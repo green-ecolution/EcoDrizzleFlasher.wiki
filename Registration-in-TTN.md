@@ -1,5 +1,5 @@
 # API-Calls
-The Flashertool has the function to create the microcontroller in the TTN. No other Functionalities, such as deleting or changing the sensors, are supported.
+The Flashertool has the function to create the microcontroller in the TTN. No other Functionalities, such as deleting or changing the sensors, are supported. All API calls can be viewed at the following link: https://www.thethingsindustries.com/docs/api/reference/http/
 
 The following servers must be addressed to create a device correctly in the TTN:
 1. Application-Server
@@ -21,6 +21,43 @@ To create the Device on the Network-Server you need the following Requestlink an
 ### Creating the Device to display it in the TTN-UI
 In addition to the specific servers, the device must be created with the following link so that it is created and displayed in the TTN within the application: `https://zde.eu1.cloud.thethings.industries/api/v3/applications/your-applicationID/devices`
 
-All API calls can be viewed at the following link: https://www.thethingsindustries.com/docs/api/reference/http/
-
 # JSON-Request-Bodys
+The following is an example JSON request body for the application server. These are required to provide the respective server with the necessary information about the device
+
+`{
+                "end_device": {
+                    "ids": {
+                        "device_id": "$deviceID",
+                        "dev_eui": "$devEUI",
+                        "join_eui": "$joinEUI",
+                        "application_ids": {
+                            "application_id": "$applicationID"
+                        }
+                    },
+                    "version_ids": {
+                        "brand_id": "heltec",
+                        "model_id": "wireless-stick-class-a-otaa",
+                        "hardware_version": "_unknown_hw_version_",
+                        "firmware_version": "1.0",
+                        "band_id": "EU_863_870"
+                    },
+                    "formatter": {
+                        "up_formatter": "FORMATTER_APPLICATION"
+                    }
+                },
+                "field_mask": {
+                    "paths": [
+                        "ids.device_id",
+                        "ids.dev_eui",
+                        "ids.join_eui",
+                        "ids.application_ids.application_id",
+                        "version_ids.brand_id",
+                        "version_ids.model_id",
+                        "version_ids.hardware_version",
+                        "version_ids.firmware_version",
+                        "version_ids.band_id",
+                        "formatters.up_formatter",
+                        "formatters.down_formatter"
+                    ]
+                }
+            }`
