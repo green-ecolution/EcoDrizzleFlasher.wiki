@@ -11,5 +11,7 @@
 # Login
 
 # Registration in TTN
+1.[API-Calls]
+2.[TEst]
 
 # Flashing of Microcontroller
