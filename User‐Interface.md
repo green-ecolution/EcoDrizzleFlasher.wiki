@@ -1,5 +1,5 @@
 # Basic Information
-The following input fields are provided for registration:
+The following input fields are provided for registration and flashing of the Microcontroller:
 1. DeviceID
 2. JoinEUI
 3. DevEUI
