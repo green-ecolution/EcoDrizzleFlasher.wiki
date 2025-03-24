@@ -37,7 +37,7 @@ The data must be specially formatted so that it arrives correctly in the TTN. Th
 2. Adding 0x
 3. Only Digits
 4. Random Generation
-5. Special letters
+5. Special Chars (ä, ü, /, %, etc.)
 
 The following input field may contain a maximum of 14 chars. It does not require the addition of “0x”, both numbers and letters may be entered, the name can't be randomly generated, special chars are not permitted (ä, ü, /, etc.).
 ```kotlin
