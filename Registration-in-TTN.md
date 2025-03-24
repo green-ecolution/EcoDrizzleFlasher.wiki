@@ -24,40 +24,41 @@ In addition to the specific servers, the device must be created with the followi
 # JSON-Request-Bodys
 The following is an example JSON request body for the application server. These are required to provide the respective server with the necessary information about the device
 
-`{
-                "end_device": {
-                    "ids": {
-                        "device_id": "$deviceID",
-                        "dev_eui": "$devEUI",
-                        "join_eui": "$joinEUI",
-                        "application_ids": {
-                            "application_id": "$applicationID"
-                        }
-                    },
-                    "version_ids": {
-                        "brand_id": "heltec",
-                        "model_id": "wireless-stick-class-a-otaa",
-                        "hardware_version": "_unknown_hw_version_",
-                        "firmware_version": "1.0",
-                        "band_id": "EU_863_870"
-                    },
-                    "formatter": {
-                        "up_formatter": "FORMATTER_APPLICATION"
-                    }
-                },
-                "field_mask": {
-                    "paths": [
-                        "ids.device_id",
-                        "ids.dev_eui",
-                        "ids.join_eui",
-                        "ids.application_ids.application_id",
-                        "version_ids.brand_id",
-                        "version_ids.model_id",
-                        "version_ids.hardware_version",
-                        "version_ids.firmware_version",
-                        "version_ids.band_id",
-                        "formatters.up_formatter",
-                        "formatters.down_formatter"
-                    ]
-                }
-            }`
+```json
+{
+    "end_device": {
+        "ids": {
+            "device_id": "$deviceID",
+            "dev_eui": "$devEUI",
+            "join_eui": "$joinEUI",
+            "application_ids": {
+                "application_id": "$applicationID"
+            }
+        },
+        "version_ids": {
+            "brand_id": "heltec",
+            "model_id": "wireless-stick-class-a-otaa",
+            "hardware_version": "_unknown_hw_version_",
+            "firmware_version": "1.0",
+            "band_id": "EU_863_870"
+        },
+        "formatter": {
+            "up_formatter": "FORMATTER_APPLICATION"
+        }
+    },
+    "field_mask": {
+        "paths": [
+            "ids.device_id",
+            "ids.dev_eui",
+            "ids.join_eui",
+            "ids.application_ids.application_id",
+            "version_ids.brand_id",
+            "version_ids.model_id",
+            "version_ids.hardware_version",
+            "version_ids.firmware_version",
+            "version_ids.band_id",
+            "formatters.up_formatter",
+            "formatters.down_formatter"
+        ]
+    }
+}
