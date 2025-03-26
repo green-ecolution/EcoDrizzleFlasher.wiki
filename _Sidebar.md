@@ -18,3 +18,6 @@
 
 # Flashing and registration of Microcontroller
 1. [Login](Flashing-and-Registration-of-Microcontroller#login)
+2. [Enter Credentials](Flashing-and-Registration-of-Microcontroller#enter-credentials)
+3. [Registration in TTN](Flashing-and-Registration-of-Microcontroller#registration-in-ttn)
+4. [Flashing the Microcontroller](Flashing-and-Registration-of-Microcontroller#flashing-the-microcontroller)
