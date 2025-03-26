@@ -27,10 +27,12 @@ Once the credentials are entered, the software automatically registers the contr
 Registration Process:
 1. The software sends the provided Device ID, JoinEUI, DevEUI, and AppKey to TTN.
 2. TTN processes the request and adds the device to the application.
-3. If the registration is successful, a confirmation message is displayed.
+3. If the registration is successful, a confirmation message is displayed. (✅ Sensor has been successfully registered in TTN)
 
 Error Handling:
-If an error occurs during registration, the software displays an error message. The user can correct the input and retry the registration.
+If an error occurs during registration, the software displays an error message. (❌ Failed to register the sensor in TTN)
+
+The user can correct the input and retry the registration.
 
 Once the device is successfully registered, proceed to flashing the microcontroller.
 
@@ -48,6 +50,12 @@ The software automatically pulls the latest firmware from the GitHub repository.
 The software uses the Arduino CLI to compile and upload the firmware to the microcontroller. The process starts automatically and may take a few moments. (About 1,5 Minutes)
 
 #### 4. Confirmation and Error Handling
-If the flashing is successful, a confirmation message is displayed. If an error occurs (board isn't connected, e.g.), an error message will be displayed.
+If the flashing is successful, a confirmation message is displayed. (✅ Flashing completed successfully!)
 
-#### 5. Once the flashing is complete, the microcontroller is ready for use with TTN.
+If an error occurs (board isn't connected, e.g.), an error message will be displayed. (❌ Flashing failed)
+
+#### :white_check_mark: Once the registration and flashing is complete, the microcontroller is ready for use with TTN.
+
+***
+
+P.S. Please note that the error messages mentioned above are currently in German within the code.
