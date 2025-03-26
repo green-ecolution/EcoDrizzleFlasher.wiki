@@ -1,6 +1,12 @@
 # API-Calls
 The Flashertool has the function to create the microcontroller in the TTN. No other Functionalities, such as deleting or changing the sensors, are supported. All API calls can be viewed at the following link: https://www.thethingsindustries.com/docs/api/reference/http/
 
+## Required API Key for Adding Devices to TTN
+To add devices to The Things Network (TTN), you need an API key with the appropriate permissions. The API key must have at least the following rights:
+* View devices in application - Can be used to see, if a devicename is allready in use
+* Create devices in application – Required to register new devices and update existing ones.
+You can generate this API key in the TTN Console under Applications → API Keys. Ensure you store it securely, as it grants access to critical application functions.
+
 ## KTOR
 To send the Requests to the TTN we use KTOR. KTOR is a Kotlin framework for building web servers and making HTTP requests. It is lightweight, asynchronous, and flexible, using Kotlin coroutines for efficiency. You can use it to create APIs or communicate with web services.
 
