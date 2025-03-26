@@ -16,4 +16,4 @@
 2. [Formatting Inputs](Registration-in-TTN#formatting-inputs)
 3. [JSON-Request-Bodys](Registration-in-TTN#json-request-bodys)
 
-# Flashing of Microcontroller
+# Flashing and registration of Microcontroller
